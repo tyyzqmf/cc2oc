@@ -181,7 +181,7 @@ fi
 # Append session ID
 if [ -n "$SESSION_ID" ]; then
   MESSAGE="${MESSAGE}
-📌 session: ${SESSION_ID}"
+📌 session: \`${SESSION_ID}\`"
 fi
 
 # Send via openclaw with timeout to prevent hanging
